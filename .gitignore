@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+logs/trading_bot.log
