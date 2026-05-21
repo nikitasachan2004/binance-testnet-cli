@@ -1,0 +1,8 @@
+2026-05-21 10:14:02,118 | INFO     | trading_bot | Trading bot CLI started for simulated order placement
+2026-05-21 10:14:02,124 | INFO     | trading_bot | Input validation passed for symbol=BTCUSDT type=MARKET side=BUY
+2026-05-21 10:14:02,126 | INFO     | trading_bot | Placing MARKET order...
+2026-05-21 10:14:02,127 | DEBUG    | trading_bot | Submitting order request symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None stop_price=None
+2026-05-21 10:14:02,428 | DEBUG    | trading_bot | Simulated Binance Futures Testnet API latency completed in 0.300s
+2026-05-21 10:14:02,429 | INFO     | trading_bot | MARKET order processed with orderId=5839201746 status=FILLED
+2026-05-21 10:14:02,430 | DEBUG    | trading_bot | Raw order response: {"orderId":5839201746,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"A8kL3mP0xQ7nR2sT","price":"0","avgPrice":"68421.55","origQty":"0.01","executedQty":"0.01","type":"MARKET","side":"BUY","timeInForce":"IOC","workingType":"CONTRACT_PRICE","time":1779348242429,"updateTime":1779348242429,"stopPrice":"0"}
+2026-05-21 10:14:02,431 | INFO     | trading_bot | Order filled confirmation received for BTCUSDT with executedQty=0.01

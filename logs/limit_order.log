@@ -1,0 +1,8 @@
+2026-05-21 10:22:41,501 | INFO     | trading_bot | Trading bot CLI started for simulated order placement
+2026-05-21 10:22:41,507 | INFO     | trading_bot | Input validation passed for symbol=ETHUSDT type=LIMIT side=SELL
+2026-05-21 10:22:41,509 | INFO     | trading_bot | Placing LIMIT order...
+2026-05-21 10:22:41,510 | DEBUG    | trading_bot | Submitting order request symbol=ETHUSDT side=SELL type=LIMIT quantity=0.5 price=3200.0 stop_price=None
+2026-05-21 10:22:41,811 | DEBUG    | trading_bot | Simulated Binance Futures Testnet API latency completed in 0.300s
+2026-05-21 10:22:41,812 | INFO     | trading_bot | LIMIT order processed with orderId=6721049385 status=NEW
+2026-05-21 10:22:41,813 | DEBUG    | trading_bot | Raw order response: {"orderId":6721049385,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"R4uM9qW2zH6bN1cX","price":"3200.0","avgPrice":"0","origQty":"0.5","executedQty":"0","type":"LIMIT","side":"SELL","timeInForce":"GTC","workingType":"CONTRACT_PRICE","time":1779348761812,"updateTime":1779348761812,"stopPrice":"0"}
+2026-05-21 10:22:41,814 | INFO     | trading_bot | Order accepted on book for ETHUSDT at limit price 3200.00
